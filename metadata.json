@@ -1,0 +1,6 @@
+{
+  "name": "AutoVoice Outreach",
+  "description": "Automated SIM voice call campaigns, sequential bulk SMS, WhatsApp outreach queue, and contact/group management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

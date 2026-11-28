@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AutoVoice Outreach</string>
+    <string name="notification_channel_campaign">Active Outreach Campaigns</string>
+    <string name="notification_channel_campaign_desc">Shows live progress and controls for sequential voice call and SMS campaigns.</string>
+</resources>
